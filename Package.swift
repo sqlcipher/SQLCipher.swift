@@ -9,7 +9,7 @@ let package = Package(
         .iOS(.v12),
         .macOS(.v10_13),
         .macCatalyst(.v13),
-        .watchOS(.v4),
+        .watchOS(.v9),
         .tvOS(.v12),
         .visionOS(.v1)
     ],
@@ -20,8 +20,8 @@ let package = Package(
     ],
     targets: [
         .binaryTarget(name: "SQLCipher",
-                      url: "https://github.com/sqlcipher/SQLCipher.swift/releases/download/5.0.0-beta.1/SQLCipher.xcframework.zip",
-                      checksum: "046c64f9179d453e5e998b09a51a75d52d4ccd869202e1e636e5cf799d9610c2"
+                      url: "https://github.com/sqlcipher/SQLCipher.swift/releases/download/5.0.0-rc/SQLCipher.xcframework.zip",
+                      checksum: "73791616b4f50607fc10d0add04a251af208b5de38fda9a778096dd5a3f95949"
                      ),
         .testTarget(
             name: "SQLCipherTests",
