@@ -20,8 +20,8 @@ let package = Package(
     ],
     targets: [
         .binaryTarget(name: "SQLCipher",
-                      url: "https://github.com/sqlcipher/SQLCipher.swift/releases/download/4.21.0/SQLCipher.xcframework.zip",
-                      checksum: "3797c858cee28ee9fca7f58a93cadee1fc461508c5ebd444e083f2cf16a8c03c"
+                      url: "https://github.com/sqlcipher/SQLCipher.swift/releases/download/4.22.0/SQLCipher.xcframework.zip",
+                      checksum: "6f9bb444b0044ef5d05dd4fdcc85c0b4d4b5ce4ed938d7b6684c6b23fd4d960a"
                      ),
         .testTarget(
             name: "SQLCipherTests",
